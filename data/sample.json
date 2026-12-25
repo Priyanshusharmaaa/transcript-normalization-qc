@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ex-01",
+    "raw": "i will arrive at 5 pm on 12/03/2026",
+    "expected_review": "Check locale-specific date interpretation; do not guess."
+  },
+  {
+    "id": "ex-02",
+    "raw": "the total is rupees 1500 only",
+    "expected_review": "Currency style may be normalized only when project rules specify."
+  },
+  {
+    "id": "ex-03",
+    "raw": "we need uh the report today",
+    "expected_review": "Preserve spoken words; punctuation should not delete filler."
+  }
+]
